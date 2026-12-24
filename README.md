@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm courtneybonilla 🌊
 
-<!--
-**courtneybonilla/courtneybonilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer · Exploring compilers and runtimes
 
-Here are some ideas to get you started:
+- 🔨 Building a side project that keeps growing
+- 📚 Learning C and Haskell
+- ⚡ Enjoys film photography and martial arts
+- 🗣️ Speaks English & Swedish
+- 🔭 Currently building a notes app
+- TypeScript
+- Python & FastAPI
+- TypeScript & React
+- R
+- Ruby
+- Python & Django
+- TypeScript & Next.js
+- Loves plants and blogging
+- Collecting hobbies faster than time
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for reading — feel free to look around._
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
